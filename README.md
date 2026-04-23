@@ -1,5 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Osman Mahmoud</h1>
+<p>💻  Front-End Developer</p>
 
 - 📫 How to reach me **osmandous222@gmail.com**
 
